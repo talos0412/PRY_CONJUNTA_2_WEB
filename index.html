@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Productos - Examen 2P</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-4">
+    
+
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h2 class="text-center">Tienda de Productos</h2>
+            </div>
+            <div class="card-body">
+                <h4 class="card-title text-center mb-4">Lista de Productos</h4>
+                
+
+                <div class="table-responsive">
+                    <table class="table table-striped" id="tabla_productos">
+                        <thead>
+                            <tr>
+                                <th>Nombre</th>
+                                <th>Precio</th>
+                                <th>Categoría</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbody_productos">
+                
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="d-grid gap-2">
+                    <button
+                        type="button"
+                        name=""
+                        id="btnCalcularTotal"
+                        class="btn btn-primary"
+                    >
+                        Calcular Total
+                    </button>
+                </div>
+                
+                <h2>Total</h2>
+                <h2 id="totalCalculo">Todavia no se ha calculado el total</h2>
+                
+            </div>
+        </div>
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/css/bootstrap.min.css"></script>
+    <script src="./public/js/funcionamiento.js"></script>
+</body>
+</html>
